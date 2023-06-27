@@ -14,11 +14,11 @@ Validate Django migrations at runtime
 ### Installation
 
 This package is [hosted on PyPI](https://pypi.org/project/django-migration-checks/), install it in your Django project via your preferred package manager:
-* Using `pip`:
+* Using [pip](https://pip.pypa.io/):
   ```
   pip install django-migration-checks
   ```
-* Using `poetry`:
+* Using [poetry](https://python-poetry.org/):
   ```
   poetry add django-migration-checks
   ```
