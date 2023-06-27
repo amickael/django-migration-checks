@@ -1,6 +1,6 @@
 # Django Migration Checks
 [![CI](https://github.com/amickael/django-migration-checks/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amickael/django-migration-checks/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/github/amickael/django-migration-checks/branch/main/graph/badge.svg?token=JZWNFIIW3Z)](https://codecov.io/github/amickael/django-migration-checks)
+[![codecov](https://codecov.io/gh/amickael/django-migration-checks/branch/main/graph/badge.svg?token=esjNByhUmZ)](https://codecov.io/gh/amickael/django-migration-checks)
 ![PyPI](https://img.shields.io/pypi/v/django-migration-checks?label=PyPI&color=blue)
 
 Validate Django migrations at runtime
